@@ -8,5 +8,5 @@ def home(request: HttpRequest):
     context = {
         "books": books
     }
-    return HttpResponse("<h1>Hello Ruslan!</h1>")
+    return render(request, "book/home.html", context)
     
